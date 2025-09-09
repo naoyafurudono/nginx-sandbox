@@ -17,12 +17,6 @@ reload:
 logs:
 	@docker-compose logs -f
 
-logs-nginx:
-	@docker-compose logs -f nginx
-
-logs-httpbin:
-	@docker-compose logs -f httpbin
-
 clean:
 	@echo "Cleaning up containers and volumes..."
 	@docker-compose down -v

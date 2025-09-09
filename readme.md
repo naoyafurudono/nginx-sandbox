@@ -9,8 +9,6 @@ nginxの設定を試せるローカル環境です。
 make start
 ```
 
-バックエンドはのdockerイメージは kennethreitz/httpbin です。
-
 ## 設定更新の適用
 
 nginxの設定ファイルを更新した後は、以下のコマンドでnginxにリロードさせられます
@@ -27,9 +25,6 @@ make logs
 
 # nginxのログのみ確認
 make logs-nginx
-
-# httpbinのログのみ確認
-make logs-httpbin
 ```
 
 nginxのログファイルは `./logs` ディレクトリに保存されます:
