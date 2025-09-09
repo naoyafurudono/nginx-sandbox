@@ -1,6 +1,8 @@
 .PHONY: start stop reload logs clean
 
 start:
+	@mkdir -p logs
+	@touch logs/access.log logs/error.log
 	@echo "Starting nginx and httpbin containers..."
 	@docker-compose up -d
 	@echo "Services started. nginx is available at http://localhost:8080"
